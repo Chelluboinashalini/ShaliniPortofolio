@@ -17,6 +17,7 @@
         <li><a href="#" onclick="showSection('about')">About</a></li>
         <li><a href="#" onclick="showSection('skills')">Skills</a></li>
         <li><a href="#" onclick="showSection('projects')">Projects</a></li>
+        <li><a href="#" onclick="showSection('achievements')">Achievements</a></li>
         <li><a href="#" onclick="showSection('resume')">Resume</a></li>
         <li><a href="#" onclick="showSection('contact')">Contact</a></li>
       </ul>
@@ -39,7 +40,7 @@
   <section id="about">
     <h2>About Me</h2>
     <p>
-      I’m Shalini, a B.Tech Final student passionate about web development and software engineering. 
+      I’m Shalini, a B.Tech Final year student passionate about web development and software engineering. 
       Skilled in HTML, CSS, JavaScript, Python, and front-end development. 
       I enjoy learning, building projects, and exploring AI tools in my free time.
     </p>
@@ -52,8 +53,8 @@
       <div class="skill-box">HTML</div>
       <div class="skill-box">CSS</div>
       <div class="skill-box">JavaScript</div>
-      <div class="skill-box">Python</div>
-      <div class="skill-box">Java (Basics)</div>
+      <div class="skill-box">Python (Basics)</div>
+      <div class="skill-box">Java</div>
       <div class="skill-box">MATLAB (Basics)</div>
     </div>
   </section>
@@ -61,17 +62,60 @@
   <!-- Projects -->
   <section id="projects">
     <h2>Projects</h2>
-    <p><b>Automatic Solar Panel Cleaning System</b><br>
-    Designed a smart automated system to clean solar panels using sensors and motors, maintaining efficiency and reducing manual maintenance time.</p>
-    <p><b>E-Commerce Website</b><br>
-    Built a fully functional online store with product catalog, cart, checkout, and responsive design using HTML, CSS, and JavaScript.</p>
+    <div class="project-container">
+
+      <div class="project-card">
+        <h3>Automatic Solar Panel Cleaning System</h3>
+        <p>
+          Designed a smart automated system to clean solar panels using sensors and motors, maintaining efficiency and reducing manual maintenance time.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>E-Commerce Website</h3>
+        <p>
+          Built a fully functional online store with product catalog, cart, checkout, and responsive design using HTML, CSS, and JavaScript.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>
+          Created a responsive personal portfolio to showcase my projects, skills, and resume using HTML, CSS, and JavaScript.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <div class="achievements-container">
+
+      <div class="achievement-card">
+        <h3>Certification</h3>
+        <p>Earned <b>ServiceNow CSA & CAD Certificates</b> demonstrating strong platform knowledge and practical implementation skills.</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>Academic Excellence</h3>
+        <p>Maintained excellent academic performance throughout B.Tech with consistent dedication and effort.</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>Hackathon Participation</h3>
+        <p>Participated in college hackathons and mini-project exhibitions showcasing innovative technical ideas.</p>
+      </div>
+
+    </div>
   </section>
 
   <!-- Resume -->
   <section id="resume">
     <h2>My Resume</h2>
     <p>You can view or upload your latest resume below.</p>
-    <a href="Shalini_Resume.pdf" class="btn" download>Download Resume</a>
+    <a href="22221A0213.pdf" class="btn" download>Download Resume</a>
     <br>
     <input type="file" id="resumeUpload" accept=".pdf" />
   </section>
@@ -79,7 +123,7 @@
   <!-- Contact -->
   <section id="contact">
     <h2>Contact Me</h2>
-    <p>Email: <a href="mailto:shalini@gmail.com">shalinichelluboina@gmail.com</a></p>
+    <p>Email: <a href="mailto:shalinichelluboina@gmail.com">shalinichelluboina@gmail.com</a></p>
     <p>Phone: +91 8297880567</p>
   </section>
 

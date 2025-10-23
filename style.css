@@ -75,7 +75,6 @@ section.active {
 
 .profile-img {
   width: 280px;
-  height: auto;
   border-radius: 20px;
   box-shadow: 0 0 25px rgba(0,0,0,0.15);
 }
@@ -146,6 +145,41 @@ p {
   background-color: #89cff0;
 }
 
+/* Project & Achievements Cards */
+.project-container, .achievements-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.project-card, .achievement-card {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 320px;
+  padding: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-top: 5px solid #ff66b3;
+}
+
+.project-card:hover, .achievement-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.project-card h3, .achievement-card h3 {
+  color: #ff3385;
+  margin-bottom: 10px;
+}
+
+.project-card p, .achievement-card p {
+  color: #555;
+  font-size: 1em;
+  line-height: 1.6;
+}
+
 /* Resume */
 #resumeUpload {
   margin-top: 20px;
@@ -166,6 +200,7 @@ p {
   background-color: #7cc9ef;
 }
 
+/* Footer */
 footer {
   text-align: center;
   padding: 20px;
@@ -173,6 +208,7 @@ footer {
   color: #333;
 }
 
+/* Responsive */
 @media (max-width: 768px) {
   .home-content {
     flex-direction: column;
@@ -180,5 +216,9 @@ footer {
 
   .profile-img {
     width: 200px;
+  }
+
+  .navbar {
+    padding: 15px 20px;
   }
 }
